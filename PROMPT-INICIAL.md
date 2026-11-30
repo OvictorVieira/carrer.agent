@@ -1,0 +1,3 @@
+# Prompt para iniciar a consultoria
+
+Use a skill career-consultant com a minha base no Google Drive. Se ela não existir, mostre o que será criado e aguarde minha confirmação. Leia o índice, o estado atual, as regras e os registros de perfil, experiências, competências, projetos e objetivos. Audite o que já existe, identifique lacunas e peça apenas os arquivos que faltam, começando pelo currículo atualizado. Não pergunte de novo o que já está registrado. Mantenha a base como fonte única da verdade, separando fatos, estimativas, hipóteses e pendências. Comece pela auditoria e pelo plano de 30 dias, sem inventar fatos. Não envie dados ou candidaturas sem minha autorização. Ao final, diga quais arquivos foram atualizados.

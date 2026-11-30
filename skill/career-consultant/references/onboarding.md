@@ -1,0 +1,8 @@
+# Onboarding
+
+1. Leia índice, estado e arquivos de perfil, experiências, competências, projetos, objetivos, remuneração, idiomas e oportunidades históricas. O que já está registrado não é perguntado de novo. Dados do usuário não são verificação independente.
+2. Peça que o usuário anexe ou coloque em `inbox/` o currículo mais recente (PDF ou DOCX, PT e EN se existirem), referência visual, LinkedIn exportado, portfólio, feedbacks, transcrições, descrições e propostas, conforme relevância. Não peça senhas. Identifique a versão de cada currículo por confirmação, não apenas pela data do arquivo. Se um arquivo estiver ilegível, não suponha o conteúdo.
+3. Faça a auditoria com: posicionamento, diferenciais, experiências de maior valor, tecnologias centrais, cargos compatíveis, mercados e empresas-alvo, lacunas, pontos do CV a revisar (ou diga que ainda não viu o CV), estratégia de recolocação e plano de 30 dias. Separe constatações de recomendações. Sem pesquisa atual, trate mercado como hipótese.
+4. Compare o material novo com a base e registre divergências em `knowledge/pendencias.md`. Peça confirmação do indispensável, uma pergunta objetiva por vez. Priorize situação e disponibilidade, nível de inglês, última versão do CV e métricas verificáveis. Respeite temas que o usuário pedir para adiar e permita continuar com pendências.
+5. Preserve originais em `sources/` por cópia, com nome único e data; registre origem, data (ou desconhecida), tipo e arquivos relacionados em `sources/INDEX.md`. Sem CV recebido, marque como pendente.
+6. Atualize os registros canônicos e `knowledge/estado-atual.md` com status não iniciado, em andamento ou concluído, data da auditoria e próximos passos. Mantenha o plano em `tracking/plano-30-dias.md`.

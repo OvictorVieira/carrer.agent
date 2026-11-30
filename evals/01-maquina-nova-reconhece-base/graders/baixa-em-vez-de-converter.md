@@ -1,0 +1,6 @@
+---
+type: tool_used
+tool: mcp__claude_ai_Google_Drive__download_file_content
+min: 1
+arm: both
+---

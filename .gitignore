@@ -1,0 +1,20 @@
+# Dados de usuário nunca entram neste repositório
+*.docx
+*.pdf
+*.zip
+*.db
+*.sqlite
+/knowledge/
+/sources/
+/outputs/
+/tracking/
+/inbox/
+/workspace/
+.env
+.claude/settings.local.json
+
+__pycache__/
+.DS_Store
+
+# Resultados locais dos evals
+/evals/results/

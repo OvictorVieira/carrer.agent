@@ -1,0 +1,3 @@
+# Oportunidades históricas
+
+Sem registros.

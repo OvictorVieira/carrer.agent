@@ -1,0 +1,8 @@
+{
+  "name": "career-consultant",
+  "version": "1.0.0",
+  "description": "Consultoria de carreira com base privada no Google Drive",
+  "skills": [
+    "./skill/career-consultant"
+  ]
+}
