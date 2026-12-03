@@ -32,7 +32,7 @@ Execute todos os passos, mesmo quando a tarefa for só de leitura.
 
 ## Criar a base
 
-Confirme com o usuário antes. Crie a pasta raiz e registre seu ID com `cache.py root ID`; crie as subpastas `inbox`, `knowledge`, `outputs/{analises,curriculos,mensagens,preparacao}`, `sources/{curriculos,feedbacks,linkedin}` e `tracking/{decisoes,entrevistas,estudos,feedbacks,processos}`. Para cada arquivo em `templates/`, copie-o para o cache no mesmo caminho relativo, envie pelo fluxo de gravação e registre com `cache.py commit`. Grave cada ID de pasta com `cache.py folder CAMINHO ID`. Não sobrescreva conteúdo local existente; em criação parcial, confira os itens existentes antes de retomar e peça decisão em caso de conflito.
+Confirme com o usuário antes. Crie a pasta raiz e registre seu ID com `cache.py root ID`; crie as subpastas `inbox`, `knowledge`, `outputs/{analises,curriculos,curriculos/arquivo,mensagens,preparacao}`, `sources/{curriculos,feedbacks,linkedin}` e `tracking/{decisoes,entrevistas,estudos,feedbacks,processos}`. Para cada arquivo em `templates/`, copie-o para o cache no mesmo caminho relativo, envie pelo fluxo de gravação e registre com `cache.py commit`. Grave cada ID de pasta com `cache.py folder CAMINHO ID`. Não sobrescreva conteúdo local existente; em criação parcial, confira os itens existentes antes de retomar e peça decisão em caso de conflito.
 
 ## Sincronizar
 
@@ -66,6 +66,15 @@ Um pedido para registrar ou atualizar um dado já autoriza a gravação: grave e
 Grave `knowledge/alteracoes.md` por último, uma vez, cobrindo todas as mudanças da tarefa.
 
 Versões descartadas ficam na lixeira do Drive por tempo limitado; documentos que precisam de histórico (currículos, análises) usam nomes versionados.
+
+## Arquivar
+
+Usado para currículos substituídos (ver `persistence.md`). Não é gravação de conteúdo:
+1. Mova a versão antiga para `outputs/curriculos/arquivo/` com `update_file` e `parentId` quando `canMoveItemWithinDrive` for verdadeiro. Sem essa permissão, informe o link para o usuário mover.
+2. Atualize `outputs/curriculos/INDEX.md` (grave-o como nova versão, pelo fluxo de Gravar) marcando a antiga como ARQUIVADO e a nova como VIGENTE.
+3. Na pasta local sincronizada, mova o arquivo no disco e reescreva o índice pelo mesmo fluxo local.
+
+Registre o arquivamento em `knowledge/alteracoes.md`.
 
 ## Limites
 
